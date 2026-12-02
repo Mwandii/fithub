@@ -7,8 +7,8 @@ export const instructor = {
   firstName: 'Alex',
   brand: 'Alex Kimani Fitness',
   title: 'Personal trainer and nutrition coach',
-  whatsapp: '254700000000', // international format, no + or spaces
-  email: 'hello@example.com',
+  whatsapp: '254718525592', // international format, no + or spaces
+  email: 'hello@alexxkimani.com',
   responseTime: '24 hours',
 };
 
