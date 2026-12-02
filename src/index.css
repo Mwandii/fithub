@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* Design tokens. Tailwind v4 reads these and generates the utilities
+   (bg-ink, text-saffron, font-display, and so on). */
+@theme {
+  --font-display: "Big Shoulders Display", sans-serif;
+  --font-sans: "Figtree", system-ui, sans-serif;
+
+  --color-chalk: #f4f5f1;
+  --color-ink: #0e1a2b;
+  --color-ink-soft: #17283e;
+  --color-saffron: #f5b301;
+  --color-saffron-hover: #ffc929;
+  --color-muted: #566173;
+  --color-line: #d6dad2;
+}
+
+@layer base {
+  /* Keeps anchored sections clear of the fixed navbar (h-16 = 4rem) */
+  html {
+    scroll-padding-top: 4rem;
+  }
+
+  body {
+    @apply bg-chalk font-sans text-ink antialiased;
+  }
+
+  /* Two-tone focus ring that stays visible on both light and dark sections */
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    box-shadow: 0 0 0 4px var(--color-saffron);
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply mx-auto w-full max-w-6xl px-5 md:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-sm bg-saffron px-6 py-3.5 text-base font-semibold text-ink transition-colors hover:bg-saffron-hover motion-reduce:transition-none;
+  }
+
+  .btn-outline-light {
+    @apply inline-flex items-center justify-center rounded-sm border border-chalk/40 px-6 py-3.5 text-base font-semibold text-chalk transition-colors hover:bg-chalk/10 motion-reduce:transition-none;
+  }
+
+  .btn-outline-dark {
+    @apply inline-flex items-center justify-center rounded-sm border border-ink px-6 py-3.5 text-base font-semibold text-ink transition-colors hover:bg-ink hover:text-chalk motion-reduce:transition-none;
+  }
+
+  .form-label {
+    @apply mb-1.5 block text-sm font-semibold;
+  }
+
+  .form-input {
+    @apply w-full rounded-sm border border-chalk/30 bg-chalk px-3.5 py-3 text-base text-ink placeholder:text-muted;
+  }
+
+  .form-input[aria-invalid='true'] {
+    @apply border-saffron ring-2 ring-saffron;
+  }
+}
