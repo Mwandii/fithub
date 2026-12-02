@@ -2,12 +2,53 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>fithub</title>
+
+    <!-- SEO: keep these in step with the content in src/data/siteData.js. Replace your-domain.com before launch. -->
+    <title>Alex Kimani Fitness | Personal trainer and nutrition coach in Nairobi</title>
+    <meta
+      name="description"
+      content="Online and in-person personal training with workout plans and nutrition advice. Train on Google Meet or at a place of your choice in Nairobi. Book a free intro call."
+    />
+    <meta name="theme-color" content="#0e1a2b" />
+    <link rel="canonical" href="https://your-domain.com/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph and Twitter: the preview shown when the link is shared on WhatsApp, Facebook, X and so on -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Alex Kimani Fitness" />
+    <meta property="og:title" content="Alex Kimani Fitness | Personal trainer and nutrition coach" />
+    <meta
+      property="og:description"
+      content="Strength, fat loss and better eating, coached one-on-one. Online or in person in Nairobi."
+    />
+    <meta property="og:url" content="https://your-domain.com/" />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1758875569256-f37c438cac65?auto=format&fit=crop&w=1200&h=630&q=80"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured data so search engines understand the business -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Alex Kimani Fitness",
+        "description": "Personal training and nutrition coaching, online and in person in Nairobi.",
+        "url": "https://your-domain.com/",
+        "areaServed": { "@type": "City", "name": "Nairobi" },
+        "serviceType": ["Personal training", "Nutrition coaching", "Online fitness coaching"]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

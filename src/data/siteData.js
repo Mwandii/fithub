@@ -252,3 +252,16 @@ export const intake = {
     { id: 'either', label: 'Not sure yet' },
   ],
 };
+
+export const socials = [
+  { platform: 'instagram', label: 'Instagram', url: 'https://instagram.com/' },
+  { platform: 'tiktok', label: 'TikTok', url: 'https://tiktok.com/' },
+  { platform: 'youtube', label: 'YouTube', url: '' }, // empty url = hidden
+  { platform: 'facebook', label: 'Facebook', url: '' },
+];
+
+export const footer = {
+  tagline: `${instructor.title}. Online and in person across Nairobi.`,
+  location: 'Nairobi, Kenya (mobile trainer)',
+  disclaimer: 'Training and nutrition advice is general guidance and does not replace medical advice.',
+};

@@ -1,15 +1,23 @@
 import { Outlet } from 'react-router-dom';
 
+import Footer from './Footer';
 import Navbar from './Navbar';
 
 function Layout() {
   return (
     <>
+      {/* Lets keyboard users jump past the navbar. Visible only when focused. */}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-sm focus:bg-saffron focus:px-4 focus:py-2 focus:font-semibold focus:text-ink"
+      >
+        Skip to main content
+      </a>
       <Navbar />
-      <main>
+      <main id="main-content" tabIndex={-1} className="focus:shadow-none focus:outline-none">
         <Outlet />
       </main>
-      {/* Footer goes here when we build it */}
+      <Footer />
     </>
   );
 }
